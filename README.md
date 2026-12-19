@@ -2,7 +2,7 @@
 
 ## Student Details
 - Name: Zaid Ali K Z
-- USN: BIET26CS612
+- USN: BIET26CS635
 - Department: Computer Science and Engineering
 - Subject: Data Structures and Applications
 
